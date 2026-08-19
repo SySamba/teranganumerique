@@ -40,7 +40,9 @@
   <link rel="icon" type="image/x-icon" href="logo.jpg">
   
   <!-- Fonts and Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <!-- CSS -->
@@ -76,7 +78,8 @@
   <!-- Navigation -->
   <nav id="navbar">
     <a href="index.html" class="logo">
-      <img src="logo.jpg" alt="Logo">
+      <img src="logo.jpg" alt="Logo TERANGA NUMÉRIQUE">
+      <span>TERANGA<strong style="color:#1652f0"> NUMÉRIQUE</strong></span>
     </a>
     
     <div class="menu-toggle">
@@ -84,7 +87,7 @@
     </div>
     
     <ul>
-      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html" class="active">Accueil</a></li>
       <li><a href="about.html">À propos</a></li>
       <li><a href="services.html">Services</a></li>
       <li><a href="contact.html">Contact</a></li>
@@ -97,9 +100,21 @@
   <section id="home" class="hero">
     <div class="hero-content">
       <div class="hero-text">
-        <h1>Solutions Digitales Innovantes au Sénégal</h1>
-        <p>TERANGA NUMÉRIQUE vous accompagne dans votre transformation digitale avec des solutions sur mesure en développement web, intelligence artificielle, cybersécurité et cloud computing. Expertise locale, standards internationaux.</p>
-        <a href="contact.html" class="cta-button">Nous contacter pour un diagnostic gratuit <i class="fas fa-arrow-right"></i></a>
+        <div class="hero-badge">
+          <span class="dot"><i class="fas fa-bolt"></i></span>
+          Agence digitale basée à Dakar, Sénégal
+        </div>
+        <h1>Des solutions digitales <span class="accent">qui font grandir</span> votre entreprise</h1>
+        <p>TERANGA NUMÉRIQUE conçoit vos sites web, vos solutions d'intelligence artificielle, votre cybersécurité et votre cloud. Expertise locale, standards internationaux, résultats mesurables.</p>
+        <div class="hero-actions">
+          <a href="devis.html" class="cta-button">Obtenir un devis gratuit <i class="fas fa-arrow-right"></i></a>
+          <a href="services.html" class="cta-button secondary"><i class="fas fa-layer-group"></i> Découvrir nos services</a>
+        </div>
+        <div class="hero-trust">
+          <div><i class="fas fa-circle-check"></i> Réponse sous 24h</div>
+          <div><i class="fas fa-circle-check"></i> Accompagnement sur mesure</div>
+          <div><i class="fas fa-circle-check"></i> Équipe Web • IA • Cyber • Cloud</div>
+        </div>
       </div>
       <div class="hero-image">
         <img src="equipe.png" alt="Équipe TERANGA NUMÉRIQUE à Dakar - Solutions digitales au Sénégal">
@@ -110,10 +125,10 @@
   <!-- Services Section -->
   <section id="services">
     <h2>Nos Services Digitaux Experts</h2>
-    <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1em; color: #64748b;">Découvrez notre gamme complète de services numériques conçus pour propulser votre entreprise vers le succès digital au Sénégal et en Afrique de l'Ouest.</p>
+    <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1em; color: #4a5578;">Découvrez notre gamme complète de services numériques conçus pour propulser votre entreprise vers le succès digital au Sénégal et en Afrique de l'Ouest.</p>
     <div class="services-grid">
       <div class="service-card">
-        <img src="images/site.png" alt="Développement Web au Sénégal" class="service-image">
+        <img src="IMAGES/site.png" alt="Développement Web au Sénégal" class="service-image">
         <div class="service-icon">
           <i class="fas fa-code"></i>
         </div>
@@ -125,7 +140,7 @@
       </div>
 
       <div class="service-card">
-        <img src="images/formation.jpg" alt="Intelligence Artificielle au Sénégal" class="service-image">
+        <img src="IMAGES/formation.jpg" alt="Intelligence Artificielle au Sénégal" class="service-image">
         <div class="service-icon">
           <i class="fas fa-brain"></i>
         </div>
@@ -137,7 +152,7 @@
       </div>
 
       <div class="service-card">
-        <img src="images/tech.jpg" alt="Cybersécurité au Sénégal" class="service-image">
+        <img src="IMAGES/tech.jpg" alt="Cybersécurité au Sénégal" class="service-image">
         <div class="service-icon">
           <i class="fas fa-shield-alt"></i>
         </div>
@@ -163,27 +178,19 @@
         
         <div class="stats">
           <div class="stat-item">
-            <div class="stat-number" style="-webkit-text-fill-color: initial; color:#1e40af; background:none; font-size:2em;">
-              <i class="fas fa-map-marker-alt" style="color:#2563eb;"></i>
-            </div>
+            <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
             <div class="stat-label">Basés à Dakar, Sénégal</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number" style="-webkit-text-fill-color: initial; color:#1e40af; background:none; font-size:2em;">
-              <i class="fas fa-bolt" style="color:#10b981;"></i>
-            </div>
+            <div class="stat-icon"><i class="fas fa-bolt"></i></div>
             <div class="stat-label">Réponse sous 24h</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number" style="-webkit-text-fill-color: initial; color:#1e40af; background:none; font-size:2em;">
-              <i class="fas fa-calendar-check" style="color:#2563eb;"></i>
-            </div>
+            <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
             <div class="stat-label">Année de création 2025</div>
           </div>
           <div class="stat-item">
-            <div class="stat-number" style="-webkit-text-fill-color: initial; color:#1e40af; background:none; font-size:2em;">
-              <i class="fas fa-layer-group" style="color:#10b981;"></i>
-            </div>
+            <div class="stat-icon"><i class="fas fa-layer-group"></i></div>
             <div class="stat-label">Experts Web • IA • Cyber • Cloud</div>
           </div>
         </div>
@@ -205,7 +212,7 @@
     <p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1em; color: #1e293b; font-weight: 500;">Restez informé des dernières tendances technologiques et découvrez nos conseils d'experts pour réussir votre transformation digitale au Sénégal.</p>
     <div class="blog-grid">
       <article class="blog-card">
-        <img src="images/marketing.jpg" alt="Transformation digitale au Sénégal">
+        <img src="IMAGES/marketing.jpg" alt="Transformation digitale au Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 15 Décembre 2024</span>
@@ -218,7 +225,7 @@
       </article>
 
       <article class="blog-card">
-        <img src="images/formation.jpg" alt="Intelligence artificielle Sénégal">
+        <img src="IMAGES/formation.jpg" alt="Intelligence artificielle Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 10 Décembre 2024</span>
@@ -231,7 +238,7 @@
       </article>
 
       <article class="blog-card">
-        <img src="images/seo.jpg" alt="Cybersécurité Sénégal">
+        <img src="IMAGES/seo.jpg" alt="Cybersécurité Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 5 Décembre 2024</span>
@@ -250,13 +257,14 @@
   </section>
 
   <!-- Call to Action Section -->
-  <section style="background: linear-gradient(135deg, #2563eb, #10b981); color: white; border-radius: 20px; text-align: center; margin: 50px 0;">
-    <h2 style="color: white;">Prêt à Transformer Votre Entreprise ?</h2>
-    <p style="font-size: 1.2em; margin-bottom: 30px;">Obtenez un devis personnalisé gratuit pour votre projet digital</p>
-    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-      <a href="devis.html" class="cta-button" style="background: white; color: #2563eb;">
-        <i class="fas fa-calculator"></i> Devis gratuit
-      </a>
+  <section class="cta-band">
+    <div class="cta-band-inner">
+      <h2>Prêt à transformer votre entreprise ?</h2>
+      <p>Obtenez un devis personnalisé gratuit, sans engagement, sous 24 heures.</p>
+      <div class="cta-band-actions">
+        <a href="devis.html" class="cta-button light"><i class="fas fa-calculator"></i> Devis gratuit</a>
+        <a href="contact.html" class="cta-button outline"><i class="fas fa-comments"></i> Parler à un expert</a>
+      </div>
     </div>
   </section>
 
@@ -304,7 +312,7 @@
     </div>
     
     <div class="copyright">
-      <p>&copy; 2024 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
+      <p>&copy; 2025 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
     </div>
   </footer>
 

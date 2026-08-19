@@ -130,18 +130,10 @@ document.addEventListener('DOMContentLoaded', function () {
     handleIntent('services');
   });
 
-  // Auto-open once per session after delay for first-time visitors
-  try {
-    const key = 'tn_chat_seen';
-    if (!sessionStorage.getItem(key)) {
-      setTimeout(() => {
-        if (!panel.classList.contains('open')) {
-          openPanel();
-        }
-        sessionStorage.setItem(key, '1');
-      }, 3000);
-    }
-  } catch (e) { /* ignore private mode errors */ }
+  // Fermeture au clavier (Échap)
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
+  });
 });
 
 // Mobile menu toggle
@@ -255,19 +247,32 @@ function animateOnScroll() {
     });
 }
 
-// Initialize animations
+// Reveal elements as they enter the viewport
 document.addEventListener('DOMContentLoaded', function() {
-    // Set initial state for animated elements
-    const elements = document.querySelectorAll('.card, .service-card, .blog-card');
-    elements.forEach(element => {
-        element.style.opacity = '0';
-        element.style.transform = 'translateY(30px)';
-        element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    const selector = '.card, .service-card, .blog-card, .feature-item, .tip-item, .process-step, .tech-item, .stat-item, .team-member, .timeline-item';
+    const elements = document.querySelectorAll(selector);
+
+    if (!('IntersectionObserver' in window)) {
+        window.addEventListener('scroll', animateOnScroll);
+        animateOnScroll();
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                setTimeout(() => { entry.target.style.transitionDelay = ''; }, 900);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+    elements.forEach((element, index) => {
+        element.classList.add('reveal');
+        element.style.transitionDelay = `${Math.min(index % 4, 3) * 90}ms`;
+        observer.observe(element);
     });
-    
-    // Animate on scroll
-    window.addEventListener('scroll', animateOnScroll);
-    animateOnScroll(); // Run once on load
 });
 
 // Counter Animation

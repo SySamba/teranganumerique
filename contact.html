@@ -40,7 +40,9 @@
   <link rel="icon" type="image/x-icon" href="logo.jpg">
   
   <!-- Fonts and Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <!-- CSS -->
@@ -71,7 +73,8 @@
   <!-- Navigation -->
   <nav id="navbar">
     <a href="index.html" class="logo">
-      <img src="logo.jpg" alt="Logo">
+      <img src="logo.jpg" alt="Logo TERANGA NUMÉRIQUE">
+      <span>TERANGA<strong style="color:#1652f0"> NUMÉRIQUE</strong></span>
     </a>
     
     <div class="menu-toggle">
@@ -89,7 +92,7 @@
   </nav>
 
   <!-- Hero Section -->
-  <section class="hero" style="height: 60vh; background: linear-gradient(135deg, #2563eb, #10b981);">
+  <section class="page-hero">
     <div class="hero-content">
       <h1>Contactez-Nous</h1>
       <p>Parlons de votre projet digital. Nos experts vous répondent sous 24h</p>
@@ -249,17 +252,17 @@
     <h2>Questions Fréquentes</h2>
     <div class="services-grid">
       <div class="card">
-        <h3><i class="fas fa-clock" style="color: #3498db; margin-right: 10px;"></i>Délai de Réponse</h3>
+        <h3><i class="fas fa-clock" style="color: #1652f0; margin-right: 10px;"></i>Délai de Réponse</h3>
         <p><strong>Nous nous engageons à vous répondre sous 24h maximum</strong>, souvent dans les heures qui suivent votre demande. Pour les urgences, contactez-nous directement par téléphone.</p>
       </div>
       
       <div class="card">
-        <h3><i class="fas fa-gift" style="color: #27ae60; margin-right: 10px;"></i>Devis Gratuit</h3>
+        <h3><i class="fas fa-gift" style="color: #0fb387; margin-right: 10px;"></i>Devis Gratuit</h3>
         <p><strong>Tous nos devis sont gratuits et sans engagement.</strong> Nous analysons vos besoins et vous proposons une solution personnalisée avec un tarif transparent.</p>
       </div>
       
       <div class="card">
-        <h3><i class="fas fa-handshake" style="color: #f39c12; margin-right: 10px;"></i>Consultation</h3>
+        <h3><i class="fas fa-handshake" style="color: #f5a524; margin-right: 10px;"></i>Consultation</h3>
         <p><strong>Première consultation gratuite de 30 minutes</strong> pour discuter de votre projet, comprendre vos enjeux et vous orienter vers la meilleure solution.</p>
       </div>
       
@@ -276,7 +279,7 @@
     <div class="card">
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: left;">
         <div>
-          <h3><i class="fas fa-business-time" style="color: #2563eb; margin-right: 10px;"></i>Horaires Bureau</h3>
+          <h3><i class="fas fa-business-time" style="color: #1652f0; margin-right: 10px;"></i>Horaires Bureau</h3>
           <ul style="list-style: none; padding: 0;">
             <li><strong>Lundi - Vendredi :</strong> 8h00 - 18h00</li>
             <li><strong>Samedi :</strong> 9h00 - 13h00</li>
@@ -285,7 +288,7 @@
         </div>
         
         <div>
-          <h3><i class="fas fa-headset" style="color: #10b981; margin-right: 10px;"></i>Support Technique</h3>
+          <h3><i class="fas fa-headset" style="color: #0fb387; margin-right: 10px;"></i>Support Technique</h3>
           <ul style="list-style: none; padding: 0;">
             <li><strong>Email :</strong> 24h/24, 7j/7</li>
             <li><strong>WhatsApp :</strong> 8h00 - 20h00</li>
@@ -294,7 +297,7 @@
         </div>
         
         <div>
-          <h3><i class="fas fa-calendar-alt" style="color: #f59e0b; margin-right: 10px;"></i>Rendez-vous</h3>
+          <h3><i class="fas fa-calendar-alt" style="color: #f5a524; margin-right: 10px;"></i>Rendez-vous</h3>
           <ul style="list-style: none; padding: 0;">
             <li><strong>Sur rendez-vous :</strong> Du lundi au samedi</li>
             <li><strong>Visioconférence :</strong> Disponible</li>
@@ -306,17 +309,19 @@
   </section>
 
   <!-- Call to Action -->
-  <section style="text-align: center; background: linear-gradient(135deg, #2563eb, #10b981); color: white; border-radius: 20px; margin: 50px 0;">
-    <h2 style="color: white;">Besoin d'une Réponse Rapide ?</h2>
-    <p style="font-size: 1.2em; margin-bottom: 30px;">Contactez-nous directement pour une réponse immédiate</p>
-    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-      <a href="tel:+221XXXXXXXXX" class="cta-button" style="background: white; color: #2563eb;">
+  <section class="cta-band">
+    <div class="cta-band-inner">
+    <h2>Besoin d'une Réponse Rapide ?</h2>
+    <p>Contactez-nous directement pour une réponse immédiate</p>
+    <div class="cta-band-actions">
+      <a href="tel:+221XXXXXXXXX" class="cta-button light">
         <i class="fas fa-phone"></i> Appeler Maintenant
       </a>
-      <a href="https://wa.me/221XXXXXXXXX" class="cta-button" style="background: #25D366; border: none;">
+      <a href="https://wa.me/221XXXXXXXXX" class="cta-button outline">
         <i class="fab fa-whatsapp"></i> WhatsApp
       </a>
     </div>
+  </div>
   </section>
 
   <!-- Footer -->
@@ -363,7 +368,7 @@
     </div>
     
     <div class="copyright">
-      <p>&copy; 2024 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
+      <p>&copy; 2025 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
     </div>
   </footer>
 

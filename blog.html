@@ -40,7 +40,9 @@
   <link rel="icon" type="image/x-icon" href="logo.jpg">
   
   <!-- Fonts and Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <!-- CSS -->
@@ -65,7 +67,8 @@
   <!-- Navigation -->
   <nav id="navbar">
     <a href="index.html" class="logo">
-      <img src="logo.jpg" alt="Logo">
+      <img src="logo.jpg" alt="Logo TERANGA NUMÉRIQUE">
+      <span>TERANGA<strong style="color:#1652f0"> NUMÉRIQUE</strong></span>
     </a>
     
     <div class="menu-toggle">
@@ -83,7 +86,7 @@
   </nav>
 
   <!-- Hero Section -->
-  <section class="hero" style="height: 60vh; background: linear-gradient(135deg, #2563eb, #10b981);">
+  <section class="page-hero">
     <div class="hero-content">
       <h1>Blog TERANGA NUMÉRIQUE</h1>
       <p>Actualités tech, conseils digitaux et insights du marché sénégalais</p>
@@ -96,7 +99,7 @@
     <div class="blog-grid">
       <!-- Article 1 -->
       <article class="blog-card">
-        <img src="images/marketing.jpg" alt="Transformation digitale au Sénégal">
+        <img src="IMAGES/marketing.jpg" alt="Transformation digitale au Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 15 Décembre 2024</span>
@@ -110,7 +113,7 @@
 
       <!-- Article 2 -->
       <article class="blog-card">
-        <img src="images/formation.jpg" alt="Intelligence artificielle Sénégal">
+        <img src="IMAGES/formation.jpg" alt="Intelligence artificielle Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 10 Décembre 2024</span>
@@ -124,7 +127,7 @@
 
       <!-- Article 3 -->
       <article class="blog-card">
-        <img src="images/seo.jpg" alt="Cybersécurité Sénégal">
+        <img src="IMAGES/seo.jpg" alt="Cybersécurité Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 5 Décembre 2024</span>
@@ -138,7 +141,7 @@
 
       <!-- Article 4 -->
       <article class="blog-card">
-        <img src="images/tech.jpg" alt="E-commerce Sénégal">
+        <img src="IMAGES/tech.jpg" alt="E-commerce Sénégal">
         <div class="blog-content">
           <div class="blog-meta">
             <span><i class="fas fa-calendar"></i> 1 Décembre 2024</span>
@@ -183,14 +186,14 @@
   <!-- Catégories -->
   <section>
     <h2>Catégories d'Articles</h2>
-    <div class="services-grid" style="grid-template-columns: repeat(4, 1fr); gap: 20px;">
+    <div class="services-grid" style="gap: 20px;">
       <div class="card" style="text-align: center;">
         <div class="service-icon">
           <i class="fas fa-laptop-code"></i>
         </div>
         <h3>Développement Web</h3>
         <p>Conseils techniques, tutoriels et bonnes pratiques pour créer des sites web performants au Sénégal.</p>
-        <span style="color: #2563eb; font-weight: 600;">12 articles</span>
+        <span style="color: #1652f0; font-weight: 600;">12 articles</span>
       </div>
 
       <div class="card" style="text-align: center;">
@@ -199,7 +202,7 @@
         </div>
         <h3>Intelligence Artificielle</h3>
         <p>Actualités IA, cas d'usage concrets et impact de l'intelligence artificielle sur l'économie sénégalaise.</p>
-        <span style="color: #10b981; font-weight: 600;">8 articles</span>
+        <span style="color: #0fb387; font-weight: 600;">8 articles</span>
       </div>
 
       <div class="card" style="text-align: center;">
@@ -217,26 +220,28 @@
         </div>
         <h3>Transformation Digitale</h3>
         <p>Stratégies, retours d'expérience et conseils pour réussir sa transformation numérique au Sénégal.</p>
-        <span style="color: #f59e0b; font-weight: 600;">15 articles</span>
+        <span style="color: #f5a524; font-weight: 600;">15 articles</span>
       </div>
     </div>
   </section>
 
   <!-- Newsletter -->
-  <section style="background: linear-gradient(135deg, #2563eb, #10b981); color: white; border-radius: 20px; text-align: center;">
-    <h2 style="color: white;">Restez Informé des Dernières Actualités Tech</h2>
-    <p style="font-size: 1.1em; margin-bottom: 30px;">Recevez notre newsletter mensuelle avec les dernières tendances technologiques, conseils d'experts et actualités du secteur numérique sénégalais.</p>
+  <section class="cta-band">
+    <div class="cta-band-inner">
+    <h2>Restez Informé des Dernières Actualités Tech</h2>
+    <p>Recevez notre newsletter mensuelle avec les dernières tendances technologiques, conseils d'experts et actualités du secteur numérique sénégalais.</p>
     
-    <form style="max-width: 500px; margin: 0 auto; display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
-      <input type="email" placeholder="Votre adresse email" style="flex: 1; min-width: 250px; padding: 15px; border: none; border-radius: 8px; font-size: 1em;">
-      <button type="submit" class="cta-button" style="background: white; color: #2563eb; border: none; white-space: nowrap;">
+    <form class="newsletter-form" onsubmit="handleNewsletterForm(event)">
+      <input type="email" placeholder="Votre adresse email" required>
+      <button type="submit" class="cta-button light">
         <i class="fas fa-envelope"></i> S'abonner
       </button>
     </form>
     
-    <p style="font-size: 0.9em; margin-top: 15px; opacity: 0.9;">
+    <p>
       <i class="fas fa-lock"></i> Vos données sont protégées. Pas de spam, désinscription facile.
     </p>
+  </div>
   </section>
 
   <!-- Articles Populaires -->
@@ -248,7 +253,7 @@
           <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #2563eb, #10b981); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">1</div>
           <div>
             <h4 style="margin-bottom: 5px;">Comment Choisir une Agence Web au Sénégal ?</h4>
-            <p style="color: #64748b; font-size: 0.9em;">Guide complet pour sélectionner le bon partenaire digital</p>
+            <p style="color: #4a5578; font-size: 0.9em;">Guide complet pour sélectionner le bon partenaire digital</p>
           </div>
         </div>
       </div>
@@ -258,7 +263,7 @@
           <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #10b981, #f59e0b); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">2</div>
           <div>
             <h4 style="margin-bottom: 5px;">Les Erreurs à Éviter en Cybersécurité</h4>
-            <p style="color: #64748b; font-size: 0.9em;">Top 10 des erreurs courantes des entreprises sénégalaises</p>
+            <p style="color: #4a5578; font-size: 0.9em;">Top 10 des erreurs courantes des entreprises sénégalaises</p>
           </div>
         </div>
       </div>
@@ -268,7 +273,7 @@
           <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #f59e0b, #e74c3c); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">3</div>
           <div>
             <h4 style="margin-bottom: 5px;">IA et Agriculture : L'Avenir du Sénégal</h4>
-            <p style="color: #64748b; font-size: 0.9em;">Comment l'IA révolutionne l'agriculture sénégalaise</p>
+            <p style="color: #4a5578; font-size: 0.9em;">Comment l'IA révolutionne l'agriculture sénégalaise</p>
           </div>
         </div>
       </div>
@@ -276,13 +281,15 @@
   </section>
 
   <!-- Call to Action -->
-  <section style="text-align: center; background: linear-gradient(135deg, #2563eb, #10b981); color: white; border-radius: 20px; margin: 50px 0;">
-    <h2 style="color: white;">Besoin d'Expertise Digitale ?</h2>
-    <p style="font-size: 1.2em; margin-bottom: 30px;">Nos experts sont là pour vous accompagner dans vos projets numériques</p>
-    <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-      <a href="contact.html" class="cta-button" style="background: white; color: #2563eb;">Nous Contacter</a>
-      <a href="devis.html" class="cta-button" style="background: transparent; border: 2px solid white;">Demander un Devis</a>
+  <section class="cta-band">
+    <div class="cta-band-inner">
+    <h2>Besoin d'Expertise Digitale ?</h2>
+    <p>Nos experts sont là pour vous accompagner dans vos projets numériques</p>
+    <div class="cta-band-actions">
+      <a href="contact.html" class="cta-button light">Nous Contacter</a>
+      <a href="devis.html" class="cta-button outline">Demander un Devis</a>
     </div>
+  </div>
   </section>
 
   <!-- Footer -->
@@ -329,7 +336,7 @@
     </div>
     
     <div class="copyright">
-      <p>&copy; 2024 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
+      <p>&copy; 2025 TERANGA NUMÉRIQUE. Tous droits réservés. | Solutions digitales au Sénégal</p>
     </div>
   </footer>
 
